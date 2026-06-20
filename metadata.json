@@ -1,0 +1,6 @@
+{
+  "name": "Facebook Clone",
+  "description": "A comprehensive Facebook-like social network clone app including News Feed, Profiles, Stories, Chat, Groups, Pages, Watch, and Marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
